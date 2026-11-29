@@ -100,21 +100,6 @@ The application uses a lightweight frontend architecture with a Supabase backend
 
 Supabase provides the database, authentication, and row-level security.
 
-The database consists of:
-
-| Table | Responsibility |
-|---|---|
-| `resources` | Resource information |
-| `categories` | Topic categories |
-| `resource_categories` | Resource-category relationships |
-| `admin_users` | Authorized administrator identification |
-
-### Database relationships
-
-Resources and categories have a many-to-many relationship through `resource_categories`.
-
-This allows one resource to belong to multiple categories and one category to contain multiple resources.
-
 ### Security
 
 Row Level Security (RLS) protects database operations.
@@ -123,33 +108,6 @@ Row Level Security (RLS) protects database operations.
 - Public users can read categories.
 - Authorized administrators can manage resources and categories.
 - Administrator access is checked using the authenticated user's UUID.
-
----
-
-## Project Structure
-
-```text
-Knowledge Library/
-│
-├── css/
-│   └── styles.css
-│
-├── js/
-│   ├── app.js
-│   ├── data.js
-│   ├── supabase.js
-│   └── libraryService.js
-│
-├── backup/
-│   └── curated_digital_library.html
-│
-├── admin.html
-├── index.html
-├── .env
-├── .gitignore
-├── package.json
-└── package-lock.json
-```
 
 ---
 
@@ -211,33 +169,6 @@ npm run build
 ```bash
 npm run preview
 ```
-
----
-
-## Deployment — Cloudflare Pages
-
-KnowledgeVerse is designed to be deployed as a static frontend using Cloudflare Pages, while Supabase continues to provide backend services.
-
-Recommended build configuration:
-
-| Setting | Value |
-|---|---|
-| Framework preset | Vite |
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| Production branch | `main` |
-
-Configure the following environment variables in Cloudflare Pages:
-
-```env
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
-```
-
-Once connected to GitHub, Cloudflare Pages can automatically deploy new production builds when changes are pushed to the production branch.
-
----
-
 ## Current Implementation
 
 The application currently includes:
