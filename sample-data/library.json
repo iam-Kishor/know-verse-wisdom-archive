@@ -1,0 +1,66 @@
+[
+  {
+    "id": 26,
+    "title": "The AI Crisis No One's Talking About",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Technology & AI",
+    "spine_color": "#0f5c5c"
+  },
+  {
+    "id": 27,
+    "title": "How Did Dubai Become the 'City of Gold'?",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Economics",
+    "spine_color": "#9a3412"
+  },
+  {
+    "id": 28,
+    "title": "What Does Buying the Dip Really Mean?",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Investing",
+    "spine_color": "#6b21a8"
+  },
+  {
+    "id": 29,
+    "title": "Brain Powered AI",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Technology & AI",
+    "spine_color": "#0e7490"
+  },
+  {
+    "id": 30,
+    "title": "The Metaverse Just Got a Reality Check",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Technology & AI",
+    "spine_color": "#d4d4d8"
+  },
+  {
+    "id": 31,
+    "title": "The Economics of Space Exploration",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Economics",
+    "spine_color": "#9a3412"
+  },
+  {
+    "id": 32,
+    "title": "Has India Cracked Its Nuclear Endgame?",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Energy & Policy",
+    "spine_color": "#065f46"
+  },
+  {
+    "id": 33,
+    "title": "Inside India's Response to the Global Helium Shortage",
+    "source": "Finshots",
+    "format": "Article",
+    "category": "Supply Chain",
+    "spine_color": "#1d4ed8"
+  }
+]
