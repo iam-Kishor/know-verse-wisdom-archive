@@ -284,9 +284,3 @@ KnowledgeVerse is built around a simple idea:
 Rather than letting interesting resources disappear into browser bookmarks and scattered links, KnowledgeVerse provides a dedicated place to preserve and explore them.
 
 A universe of knowledge, curated for curious minds.
-
----
-
-## License
-
-Choose and add an appropriate open-source license before publishing the repository.
