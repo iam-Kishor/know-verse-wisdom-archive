@@ -1,3 +1,16 @@
+<div align="center">
+  <h1>🌌 Knowledge Verse</h1>
+  <p><strong>A universe of knowledge, curated for curious minds.</strong></p>
+</div>
+
+---
+
+<div align="center">
+  <img src="./assets/shelf-preview.png" alt="Knowledge Verse 2-Row 3D Spine Shelf Preview" width="100%" />
+</div>
+
+---
+
 ## 📖 Overview
 
 **KnowledgeVerse** is a personal digital knowledge library built to collect, organize, discover, and explore valuable learning resources in one place.
