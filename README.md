@@ -1,28 +1,3 @@
-<div align="center">
-  <img src="./assets/favicon.png" alt="Knowledge Verse Emblem" width="88" />
-  <br /><br />
-  <img src="./assets/logo-banner.png" alt="Knowledge Verse by Kishor" width="380" />
-  <h1>🌌 Knowledge Verse</h1>
-  <p><em>"Living by design, not by default."</em></p>
-  <p><strong>A universe of knowledge, curated for curious minds.</strong></p>
-  <p>
-    <a href="https://your-site.pages.dev"><strong>🌐 Live Shelf</strong></a> ·
-    <a href="#-project-vision"><strong>💡 Project Vision</strong></a> ·
-    <a href="#-features"><strong>✨ Features</strong></a> ·
-    <a href="#%EF%B8%8F-architecture"><strong>🏗️ Architecture</strong></a> ·
-    <a href="#-current-implementation"><strong>📌 Current Status</strong></a> ·
-    <a href="#-sample-dataset"><strong>📂 Sample Dataset</strong></a>
-  </p>
-</div>
-
----
-
-<div align="center">
-  <img src="./assets/shelf-preview.png" alt="Knowledge Verse 2-Row 3D Spine Shelf Preview" width="100%" />
-</div>
-
----
-
 ## 📖 Overview
 
 **KnowledgeVerse** is a personal digital knowledge library built to collect, organize, discover, and explore valuable learning resources in one place.
